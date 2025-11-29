@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+div{
+  width: 500px;
+  height: 500px;
+  margin: 200px auto;
+  border-radius: 50%;
+  cursor: pointer;
+  background-color: red;
+  /* animation: animation 10s infinite linear; */
+}
+
+/* div:hover{
+    background-color: blue;
+}
+
+div:active{
+    background-color: orange;
+} */
+
+
+/* @keyframes animation {
+    0%{
+        background-color: red;
+    }
+
+   50%{
+        background-color: blue;
+    }
+
+    75%{
+        background-color: orange;
+    }
+} */
